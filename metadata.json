@@ -1,0 +1,6 @@
+{
+  "name": "SENSZ Copy ID",
+  "description": "Aplikasi salin ID game cepat dengan overlay mengambang neon, impor daftar id.txt, pencarian/lompat #nomor, logo kustom, dan penyimpanan posisi otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

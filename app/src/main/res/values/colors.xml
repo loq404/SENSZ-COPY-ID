@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sensz_obsidian">#FF0B0D17</color>
+    <color name="sensz_surface">#FF131726</color>
+    <color name="sensz_cyan">#FF00E5FF</color>
+    <color name="sensz_emerald">#FF00FF88</color>
+    <color name="sensz_amber">#FFFFD600</color>
+    <color name="sensz_rose">#FFFF4081</color>
+    <color name="sensz_purple">#FFB388FF</color>
+    <color name="sensz_orange">#FFFF9100</color>
+</resources>

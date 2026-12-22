@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">SENSZ Copy ID</string>
+    <string name="brand_title">SENSZ COPY ID</string>
+    <string name="brand_subtitle">PRO ID UTILITY</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_list">Daftar ID</string>
+    <string name="nav_settings">Pengaturan</string>
+
+    <!-- Home -->
+    <string name="status_overlay_active">Overlay Aktif</string>
+    <string name="status_overlay_inactive">Overlay Nonaktif</string>
+    <string name="action_start_overlay">Aktifkan Overlay</string>
+    <string name="action_stop_overlay">Matikan Overlay</string>
+    <string name="action_grant_overlay">Beri Izin Overlay</string>
+    <string name="action_copy_id">SALIN ID</string>
+    <string name="action_copy_full">SALIN BARIS</string>
+    <string name="action_search_jump">CARI / LOMPAT</string>
+    <string name="action_import_txt">Impor .txt</string>
+    <string name="action_export_txt">Ekspor .txt</string>
+    <string name="action_paste_bulk">Tempel Banyak</string>
+    <string name="action_add_single">Tambah ID</string>
+
+    <!-- Overlay Notification -->
+    <string name="notif_channel_name">Overlay Mengambang SENSZ</string>
+    <string name="notif_channel_desc">Menampilkan jendela salin ID game di atas aplikasi lain</string>
+    <string name="notif_title">SENSZ Copy ID Aktif</string>
+    <string name="notif_text">Ketuk untuk membuka pengelola atau hentikan overlay</string>
+    <string name="notif_stop">Tutup</string>
+
+    <!-- Empty & Messages -->
+    <string name="empty_list_title">Daftar ID Masih Kosong</string>
+    <string name="empty_list_desc">Impor file id.txt, tempel banyak baris sekaligus, atau tambahkan ID game secara manual untuk mulai menyalin cepat.</string>
+    <string name="toast_copied_prefix">Tersalin: %1$s</string>
+    <string name="toast_not_found">Tidak ditemukan</string>
+    <string name="toast_import_empty">File tidak berisi ID yang valid</string>
+    <string name="toast_import_success">%1$d ID berhasil diimpor</string>
+    <string name="toast_export_success">Daftar ID berhasil diekspor</string>
+    <string name="toast_logo_updated">Logo overlay diperbarui</string>
+    <string name="toast_logo_reset">Logo dikembalikan ke default</string>
+    <string name="permission_overlay_title">Izin Tampil di Atas Aplikasi Lain</string>
+    <string name="permission_overlay_desc">Agar jendela salin ID mengambang dapat muncul di atas game, aktifkan izin "Tampil di atas aplikasi lain" untuk SENSZ Copy ID di pengaturan.</string>
+    <string name="hint_search_jump">Ketik ID, nama, atau #nomor urut</string>
+    <string name="hint_single_entry">Contoh: 123456789 PlayerOne</string>
+    <string name="hint_bulk_entry">Satu ID per baris. Mendukung pemisah spasi, |, koma, atau ;</string>
+    <string name="overlay_resize_label">◢ tarik</string>
+    <string name="cd_brand_logo">Logo SENSZ Copy ID</string>
+    <string name="cd_prev_id">ID sebelumnya</string>
+    <string name="cd_next_id">ID berikutnya</string>
+    <string name="cd_copy_id">Salin ID ini</string>
+    <string name="cd_edit_id">Ubah ID</string>
+    <string name="cd_delete_id">Hapus ID</string>
+    <string name="cd_minimize_overlay">Kecilkan panel</string>
+    <string name="cd_close_overlay">Tutup overlay</string>
+</resources>
